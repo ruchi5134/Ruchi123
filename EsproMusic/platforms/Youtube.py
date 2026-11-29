@@ -9,7 +9,7 @@ from py_yt import VideosSearch, Playlist
 import aiohttp
 
 API_URL = os.environ.get("API_URL", "https://api.shrutibots.in")
-API_KEY = os.environ.get("API_KEY", "ShrutiBotsJFIi1JLwFZKEnstrR4li") 
+API_KEY = os.environ.get("API_KEY", "ShrutiBots9uYSoY4uLS4nu5SgYBaH") 
 DOWNLOAD_DIR = "downloads"
 
 
