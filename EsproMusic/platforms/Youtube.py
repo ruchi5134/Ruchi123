@@ -1,4 +1,4 @@
-import asy
+import asyncio
 import re
 from typing import Union
 import yt_dlp
